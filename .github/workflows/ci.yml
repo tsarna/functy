@@ -44,6 +44,6 @@ jobs:
     # Pinned by commit, as a moving tag here would let anyone who could push one
     # to ci-shared run code in every calling repo. Renovate keeps it current
     # from the trailing version comment.
-    uses: tsarna/ci-shared/.github/workflows/ci-gate.yml@85244f4e73be1b93e928818027f8dee55e4e8006 # v1.2.0
+    uses: tsarna/ci-shared/.github/workflows/ci-gate.yml@d9a3a1251b3651a0092faa0cb9aac406691c39fa # v1.3.0
     with:
       needs: ${{ toJSON(needs) }}
